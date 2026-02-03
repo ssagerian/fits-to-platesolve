@@ -1,0 +1,28 @@
+# Data products
+raw/
+frames_*/
+processed/
+*.fits
+*.png
+*.mp4
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+
+# stupid notepad++ bak
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
